@@ -1,6 +1,6 @@
 # Monthly Bookkeeping & Bank Reconciliation
 
-![Ringkasan laba rugi November 2026 dan dua angka kontrol](B-tipografi 1.svg)
+![Ringkasan laba rugi November 2026 dan dua angka kontrol](B-tipografi-1.svg)
 
 Simulasi pembukuan satu bulan (1–30 November 2026) untuk usaha jasa kebersihan dan perawatan gedung, dikerjakan di Microsoft Excel: pemeriksaan dokumen, jurnal umum, rekonsiliasi bank, neraca saldo, sampai laporan laba rugi dan laporan posisi keuangan.
 
